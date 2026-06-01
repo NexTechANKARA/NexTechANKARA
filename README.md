@@ -1,85 +1,105 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF6B1A&height=120&section=header" />
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=FF6B1A&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Parth+Pawar+%F0%9F%91%8B;Student+%26+AI+Builder;Shipping+apps+that+actually+work;Future+Rockstar+Games+Dev+%F0%9F%8E%AE" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=FF6B1A&center=true&vCenter=true&width=500&lines=Hey+there%2C+I'm+Parth+Pawar+%F0%9F%91%8B;Student+%26+AI+Builder;Shipping+things+that+actually+work;Future+Rockstar+Games+Dev+%F0%9F%8E%AE" alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-pawar-b64036413)
-[![GitHub followers](https://img.shields.io/github/followers/NexTechANKARA?style=for-the-badge&logo=github&logoColor=white&color=181717)](https://github.com/NexTechANKARA)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-pawar-b64036413)
+&nbsp;
+[![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NexTechANKARA)
+
+<img src="https://komarev.com/ghpvc/?username=NexTechANKARA&color=FF6B1A&style=flat-square&label=Profile+Views" />
 
 </div>
 
----
+<br/>
 
-## About Me
+```typescript
+const parth = {
+  location : "Pune, India 🇮🇳",
+  role     : "Student & AI Builder",
+  building : "AI-Career-Buddy — resume → quiz → roadmap → jobs, all in one loop",
+  dream    : "Rockstar Games 🎮  |  open worlds  |  AI-driven NPCs",
+  learning : ["LLMs", "Game Dev", "ML fine-tuning"],
+  motto    : "Ship it. Then make it better.",
+};
+```
 
-I'm a student from **Pune, India** who builds AI-powered products that ship — not just experiments that live in notebooks.
+<br/>
 
-- Currently building **[AI-Career-Buddy](https://github.com/NexTechANKARA/AI-Career-Buddy)** — a full AI career companion (resume parsing → adaptive quiz → skill gap → roadmap → jobs, all connected)
-- I write Python for ML and TypeScript for everything that needs to look good
-- Long-term goal: work at **Rockstar Games** and help build the next open-world masterpiece
-- I learn best by shipping things — half the repos here started as "let me just try this"
-
----
+<div align="center">
 
 ## Tech Stack
 
-**AI / ML**
+<img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,tailwind,supabase,postgres,git&theme=dark&perline=8" />
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+<br/><br/>
+
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-**Full-Stack**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend / DB**
-
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-FFD21E?style=flat-square&logoColor=black)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
+
+</div>
+
+<br/>
 
 ---
 
-## Featured Project
+## Featured Build
+
+<a href="https://github.com/NexTechANKARA/AI-Career-Buddy">
+  <img align="right" width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=NexTechANKARA&repo=AI-Career-Buddy&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B1A&icon_color=FF6B1A" />
+</a>
 
 ### AI-Career-Buddy
-> AI-powered career companion — the full loop from resume to placement.
 
-Takes a user from *"I don't know what to do"* to *"I've been placed"* — resume parsing feeds an adaptive quiz, quiz output drives skill gap analysis, skill gap generates a personalized roadmap, roadmap powers job matching. Everything connected, no re-entering data.
+The full career loop — one upload triggers everything.
 
-**Stack:** Next.js 14 · Supabase · Groq (Llama 3.1) · HuggingFace · QLoRA fine-tuned resume model · Prisma
+- Resume parsed → quiz adapts to your background
+- Quiz scores → skill gap identified automatically  
+- Skill gap → AI roadmap generated in seconds
+- Roadmap → matched job recommendations
 
-[![Repo](https://img.shields.io/badge/View_Repo-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/NexTechANKARA/AI-Career-Buddy)
+Built for **SIH hackathon**, powered by Groq + a QLoRA fine-tuned resume model.
+
+<br clear="right"/>
 
 ---
+
+<div align="center">
 
 ## GitHub Stats
 
-<div align="center">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=NexTechANKARA&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B1A&icon_color=FF6B1A&text_color=C9D1D9&count_private=true" />
+&nbsp;
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NexTechANKARA&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=FF6B1A&text_color=C9D1D9" />
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=NexTechANKARA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NexTechANKARA&layout=compact&theme=tokyonight&hide_border=true" />
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=NexTechANKARA&theme=tokyonight&hide_border=true&background=0D1117&ring=FF6B1A&fire=FF6B1A&currStreakLabel=FF6B1A" />
 
 </div>
+
+<br/>
 
 ---
 
-## The Dream
-
-Every line of code I write is practice for the day I'm building systems at **Rockstar Games** — AI-driven NPCs, procedural worlds, physics that feel alive. That's the goal. Everything else is training.
-
----
-
 <div align="center">
 
-*Open to collaborations, hackathons, and interesting problems.*
+### The End Goal
 
-[![LinkedIn](https://img.shields.io/badge/Let's_connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-pawar-b64036413)
+*Every project I ship is practice for the day I'm building at* **Rockstar Games** —
+*AI-driven worlds, systems that feel alive, games that last a generation.*
+
+<br/>
+
+*Open to collabs, hackathons & interesting problems*
+
+[![Let's connect](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parth-pawar-b64036413)
 
 </div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FF6B1A&height=100&section=footer" />
