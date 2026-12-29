@@ -35,7 +35,7 @@ const parth = {
 
 ## Tech Stack
 
-<img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,tailwind,supabase,postgres,git&theme=dark&perline=8" />
+<img src="https://skillicons.dev/icons?i=python,pytorch,opencv,ts,js,react,nextjs,tailwind,nodejs,express,mongodb,postgres,supabase,git&theme=dark&perline=7" />
 
 <br/><br/>
 
@@ -47,6 +47,25 @@ const parth = {
 </div>
 
 <br/>
+
+---
+
+## Experience
+
+### Software Developer Intern, ZGX Media
+Jul 2026 to Sep 2026, Pune
+
+Worked on **PeopleHub**, an HR management suite built with React, Tailwind CSS, Node.js, Express.js and MongoDB.
+
+- Migrated the app from a Supabase cloud backend to a self-hosted Express and MongoDB REST API
+- Built secure login with bcrypt-hashed passwords and JWT sessions, plus CSRF protection and rate limiting
+- Implemented role-based access control with 35+ permissions enforced on the server, not just in the UI
+- Worked on attendance, leave, payroll and hiring modules; added an audit log, file uploads and Excel export
+
+### Certifications
+
+- [AI Agent Security & Prompt Injection with IBM Bob](https://skills.yourlearning.ibm.com/certificate/URL-ED303183AB04), IBM SkillsBuild, Dec 2026
+- [AI Agent Security & Prompt Injection with IBM](https://goproov.com/verify/b3eabff5f2a98c3c78361857f68b871ddd603ef8be7c9b26069c21cfb61d2b02), ProoV, Dec 2026
 
 ---
 
